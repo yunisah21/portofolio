@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Premium - Authentic Japanese Green Tea</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!--AOS Animation -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+   <nav class="fixed w-full z-50 glass-effect border-b border-gray-200 shadow-sm transition-all duration-300" id="navbar">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-20">
+            <div class="flex items-center space-x-2">
+                <span class="text-2xl font-bold gradient-text">Matcha Premium</span>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-green-700 transition-colors font-medium">Home</a>
+                <a href="#about" class="text-gray-700 hover:text-green-700 transition-colors font-medium">About</a>
+                <a href="#products" class="text-gray-700 hover:text-green-700 transition-colors font-medium">Products</a>
+                <a href="#gallery" class="text-gray-700 hover:text-green-700 transition-colors font-medium">Gallery</a>
+                <a href="#contact" class="text-gray-700 hover:text-green-700 transition-colors font-medium">Contact</a>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#products" class="bg-gradient-to-r from-green-700 to-green-600 text-white px-6 py-2.5 rounded-full font-medium hover:shadow-lg transition-all transform hover:scale-105 hidden md:block">
+                    Shop Now
+                </a>
+                <button id="mobile-menu-button" class="md:hidden text-gray-700 hover:text-green-700 text-3xl">
+                    ☰
+                </button>
+            </div>
+        </div>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden fixed inset-0 bg-white bg-opacity-95 backdrop-blur-sm p-6">
+        <div class="flex flex-col space-y-4 text-center mt-20">
+            <a href="#home" class="text-3xl text-gray-800 hover:text-green-700 transition-colors font-bold menu-item">Home</a>
+            <a href="#about" class="text-3xl text-gray-800 hover:text-green-700 transition-colors font-bold menu-item">About</a>
+            <a href="#products" class="text-3xl text-gray-800 hover:text-green-700 transition-colors font-bold menu-item">Products</a>
+            <a href="#gallery" class="text-3xl text-gray-800 hover:text-green-700 transition-colors font-bold menu-item">Gallery</a>
+            <a href="#contact" class="text-3xl text-gray-800 hover:text-green-700 transition-colors font-bold menu-item">Contact</a>
+            <a href="#products" class="mt-8 bg-gradient-to-r from-green-700 to-green-600 text-white px-8 py-4 rounded-full font-bold hover:shadow-xl transition-all">Shop Now</a>
+        </div>
+        <button id="close-menu-button" class="absolute top-6 right-6 text-gray-800 text-4xl">
+            &times;
+        </button>
+    </div>
+</nav>
+
+<section id="home" class="w-full bg-cover bg-center bg-no-repeat pt-20 relative overflow-hidden" 
+         style="background-image: url('assets/images/matcha2.jpg');">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32 md:py-48 relative z-10">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div data-aos="fade-right">
+                <h1 class="text-6xl md:text-7xl font-bold mb-6 leading-tight font-['Playfair_Display']">
+                    <span class="gradient-text">Discover</span><br>
+                    <span class="text-white drop-shadow-lg">Pure Japanese</span><br> <span class="gradient-text">Matcha</span>
+                </h1>
+                <p class="text-xl text-white drop-shadow-lg mb-8 leading-relaxed max-w-lg">
+                    Rasakan kesegaran autentik matcha premium dari perkebunan teh terbaik Jepang. Kaya antioksidan, energi alami untuk hari yang lebih produktif.
+                </p>
+                </div>
+            <div class="hidden md:block">
+                </div>
+        </div>
+    </div>
+    <div class="absolute inset-0 bg-black opacity-40"></div>
+    <div class="absolute top-10 -right-10 w-72 h-72 bg-green-200 rounded-full opacity-30 blur-3xl z-0"></div>
+    <div class="absolute -bottom-10 -left-10 w-72 h-72 bg-green-300 rounded-full opacity-20 blur-3xl z-0"></div>
+</section>
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-4 gradient-text">Why Choose Our Matcha?</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Kualitas premium dari perkebunan tradisional Jepang</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 rounded-2xl hover-lift bg-gradient-to-br from-green-50 to-emerald-50" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-600 to-green-700 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-4xl">🌿</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">100% Organic</h3>
+                    <p class="text-gray-600 leading-relaxed">Ditanam tanpa pestisida dengan metode tradisional yang ramah lingkungan</p>
+                </div>
+                <div class="text-center p-8 rounded-2xl hover-lift bg-gradient-to-br from-green-50 to-emerald-50" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-600 to-green-700 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-4xl">⚡</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">Natural Energy</h3>
+                    <p class="text-gray-600 leading-relaxed">Energi yang stabil sepanjang hari tanpa efek samping seperti kopi</p>
+                </div> 
+                <div class="text-center p-8 rounded-2xl hover-lift bg-gradient-to-br from-green-50 to-emerald-50" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-20 h-20 bg-gradient-to-br from-green-600 to-green-700 rounded-2xl flex items-center justify-center mx-auto mb-6 shadow-lg">
+                        <span class="text-4xl">💚</span>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-3 text-gray-800">Rich Antioxidants</h3>
+                    <p class="text-gray-600 leading-relaxed">Mengandung EGCG tinggi untuk meningkatkan kesehatan dan imunitas</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Products Section -->
+    <section id="products" class="py-24 hero-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-4 gradient-text">Our Premium Collection</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Pilih grade matcha sesuai kebutuhan Anda</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Product 1 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover-lift" data-aos="flip-left" data-aos-delay="100">
+                    <div class="image-zoom">
+                        <img src="assets/images/matcha2.jpg" 
+                             alt="Ceremonial Grade Matcha" 
+                             class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="inline-block bg-green-100 text-green-700 text-xs font-bold px-3 py-1 rounded-full mb-4">
+                            BEST SELLER
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-gray-800">Ceremonial Grade</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Premium tertinggi untuk upacara teh tradisional. Rasa halus, warna hijau vibrant, dan aroma menenangkan.</p>
+                        <div class="flex items-baseline mb-6">
+                            <span class="text-4xl font-bold text-green-700">Rp 450K</span>
+                            <span class="text-gray-500 ml-2 line-through">Rp 550K</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-green-700 to-green-600 text-white py-4 rounded-xl font-semibold hover:shadow-lg transition-all transform hover:-translate-y-1">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>        
+                <!-- Product 2 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover-lift" data-aos="flip-left" data-aos-delay="200">
+                    <div class="image-zoom">
+                        <img src="assets/images/matcha3.jpg" 
+                             alt="Premium Grade Matcha" 
+                             class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="inline-block bg-amber-100 text-amber-700 text-xs font-bold px-3 py-1 rounded-full mb-4">
+                            POPULAR
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-gray-800">Premium Grade</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Sempurna untuk minuman sehari-hari. Keseimbangan optimal antara rasa dan manfaat kesehatan.</p>
+                        <div class="flex items-baseline mb-6">
+                            <span class="text-4xl font-bold text-green-700">Rp 320K</span>
+                            <span class="text-gray-500 ml-2 line-through">Rp 400K</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-green-700 to-green-600 text-white py-4 rounded-xl font-semibold hover:shadow-lg transition-all transform hover:-translate-y-1">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="bg-white rounded-3xl overflow-hidden shadow-xl hover-lift" data-aos="flip-left" data-aos-delay="300">
+                    <div class="image-zoom">
+                        <img src="assets/images/matcha4.jpg" 
+                             alt="Culinary Grade Matcha" 
+                             class="w-full h-64 object-cover">
+                    </div>
+                    <div class="p-8">
+                        <div class="inline-block bg-blue-100 text-blue-700 text-xs font-bold px-3 py-1 rounded-full mb-4">
+                            VALUE
+                        </div>
+                        <h3 class="text-2xl font-bold mb-3 text-gray-800">Culinary Grade</h3>
+                        <p class="text-gray-600 mb-6 leading-relaxed">Ideal untuk latte, smoothie, dan baking. Rasa matcha yang kuat dan konsisten untuk kreasi kuliner.</p>
+                        <div class="flex items-baseline mb-6">
+                            <span class="text-4xl font-bold text-green-700">Rp 220K</span>
+                            <span class="text-gray-500 ml-2 line-through">Rp 280K</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-green-700 to-green-600 text-white py-4 rounded-xl font-semibold hover:shadow-lg transition-all transform hover:-translate-y-1">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-4 gradient-text">Matcha Moments</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Inspirasi dari komunitas pecinta matcha kami</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="image-zoom rounded-2xl overflow-hidden shadow-lg" data-aos="zoom-in" data-aos-delay="100">
+                    <img src="assets/images/matcha5.jpg" 
+                         alt="Matcha Latte" 
+                         class="w-full h-64 object-cover">
+                </div>
+                <div class="image-zoom rounded-2xl overflow-hidden shadow-lg" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="assets/images/maatcha12.jpg" 
+                         alt="Matcha Bowl" 
+                         class="w-full h-64 object-cover">
+                </div>
+                <div class="image-zoom rounded-2xl overflow-hidden shadow-lg" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/images/matcha11.jpg" 
+                         alt="Matcha Dessert" 
+                         class="w-full h-64 object-cover">
+                </div>
+                <div class="image-zoom rounded-2xl overflow-hidden shadow-lg" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="assets/images/matcha6.jpg" 
+                         alt="Matcha Powder" 
+                         class="w-full h-64 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="py-24 hero-pattern">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-5xl font-bold mb-4 gradient-text">What Our Customers Say</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">Testimoni dari ribuan pelanggan setia kami</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-2xl">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"Matcha terbaik yang pernah saya coba! Rasanya sangat lembut dan memberikan energi yang konsisten sepanjang hari tanpa bikin jantung berdebar."</p>
+                    <div class="flex items-center">
+                        <img src="assets/images/matcha7.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold text-gray-800">yoojins</div>
+                            <div class="text-gray-500 text-sm">Jakarta</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-2xl">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"Kualitas premium dengan harga reasonable. Packaging cantik, cocok banget buat kado. Sekarang matcha latte jadi ritual pagi saya!"</p>
+                    <div class="flex items-center">
+                        <img src="assets/images/matcha9.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold text-gray-800">sehun</div>
+                            <div class="text-gray-500 text-sm">Surabaya</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 text-2xl">★★★★★</div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6 leading-relaxed">"Customer service responsif, pengiriman cepat, dan produknya autentik! Warna hijau vibrant banget, pasti original dari Jepang. Highly recommended!"</p>
+                    <div class="flex items-center">
+                        <img src="assets/images/matcha10.jpg" alt="Customer" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <div class="font-bold text-gray-800">mingyu</div>
+                            <div class="text-gray-500 text-sm">Bandung</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- CTA Section -->
+    <section class="py-24 bg-gradient-to-br from-green-700 to-green-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center" data-aos="zoom-in">
+            <h2 class="text-5xl font-bold mb-6">Ready to Experience Premium Matcha?</h2>
+            <p class="text-xl mb-10 opacity-90">Dapatkan diskon 20% untuk pembelian pertama Anda hari ini!</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#products" class="bg-white text-green-700 px-10 py-4 rounded-full font-bold text-lg hover:shadow-2xl transform hover:-translate-y-1 transition-all">
+                    Shop Now
+                </a>
+                <a href="#contact" class="border-2 border-white text-white px-10 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-green-700 transition-all">
+                    Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <span class="text-3xl">🍵</span>
+                        <span class="text-2xl font-bold">Matcha Premium</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">Bringing authentic Japanese matcha to Indonesia since 2020.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Products</a></li>
+                        <li><a href="#gallery" class="hover:text-white transition-colors">Gallery</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Contact</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📍 yogyakarta, Indonesia</li>
+                        <li>📧 gweh@matchapremium.id</li>
+                        <li>📱 +62 812-3456-7890</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                            <span>📷</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                            <span>💬</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-green-800 rounded-full flex items-center justify-center hover:bg-green-600 transition-colors">
+                            <span>✉️</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-green-800 pt-8 text-center text-white-400">
+                <p>&copy; 2025 Matcha Premium. All rights reserved. Made with in Indonesia</p>
+            </div>
+        </div>
+    </footer>
+    <!-- AOS Script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
